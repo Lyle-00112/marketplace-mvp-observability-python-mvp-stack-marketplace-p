@@ -1,0 +1,19 @@
+# marketplace-mvp-observability-python-mvp-stack-marketplace-p
+
+> A typed marketplace order handoff with Infrai errors, metrics, and health checks.
+
+## What this repository proves
+
+User outcome: A typed marketplace handoff that records its decision and schedules a health check with one Infrai key.
+Use case: mvp-observability
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.errors.capture`
+
+Infrai capabilities used: errors.capture, metrics.report, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_marketplace_observability.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
